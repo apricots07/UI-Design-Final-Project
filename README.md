@@ -1,3 +1,8 @@
+
+ Esmanur Papakçı - 240404037
+
+ Figma: https://www.figma.com/design/jTUl4krcm5NLHGVn3a0Ma7/UI-UX-Design?node-id=0-1&t=5KEUiWZswq5p3Leu-1
+ 
  THE LAST PATIENT
 
 A Psychological Horror Game
