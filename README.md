@@ -136,7 +136,7 @@ The project is organized into folders for main menu assets, scenes, settings, sc
 
 **Playtest Status:** Completed
 
-**Tester:** Islam (Classmate)
+**Tester:** Islam Soylu
 
 ### Player Feedback
 
