@@ -107,7 +107,7 @@ At least 5 different effects across the project.
 
 ## 9. Playtest
 - Tester: Islam Soylu
-- What they said:
+- What he said:
   - The Pause Menu needed a better design and better functionality.
   - The game needed more gameplay mechanics and interactive elements.
   - The Game Over / Win screen felt incomplete.
