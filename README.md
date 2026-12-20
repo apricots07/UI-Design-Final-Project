@@ -121,8 +121,14 @@ At least 5 different effects across the project.
 
 ## AI Use
 - **AI image tools**: used to create background images and graphic elements for the hospital atmosphere (Splash, Main Menu and Game backgrounds).
-- **Claude (Anthropic)**: helped write the C# scripts for the Splash, Settings, Pause, Game Over/Win screens, the core mechanic and the DOTween effects; wrote the editor setup tool (`FinalProjectSetup.cs`) that organizes the folders and wires the scenes; generated the blood vial, patient file, pause and panel icons and all sound effects / music with code; drafted this README. I tested and adjusted everything in Unity.
-- AI was also used to understand C# code, find errors and troubleshoot Unity issues. All AI output was reviewed, tested and adjusted by me in Unity.
+- **Claude (Anthropic)** – I used AI support for these parts:
+  - **Button backgrounds:** the worn blood-red plates of the Settings tab buttons (`UI_Button_Tab`, `UI_Button_Tab_Active`) were made with AI.
+  - **Patient file animation:** I could not set up the animation of the patient files on the Game Play screen myself (pop in, slowly fade, fly up when collected), so it was made with AI (`PatientFilePickup.cs`).
+  - **Errors and bugs:** AI helped me find and fix errors, e.g. the Settings close (X) button that did not react to clicks, broken background images after an import setting change, and panels that did not fit on 4:3 screens.
+  - **Code and tools:** help with the C# scripts for the Splash, Settings, Pause and Game Over/Win screens, the core mechanic and the DOTween effects, and the editor tools (`FinalProjectSetup.cs`, `SyncToGitHubFolder.cs`).
+  - **Icons and sound:** the blood vial, patient file, pause and panel icons and the sound effects / music were generated with code.
+  - **Documentation:** drafting this README and the wireframes / screen flow images in Figma.
+- All AI output was reviewed, tested and adjusted by me in Unity.
 
 ## Credits & Licences
 | Asset | Source | Licence |
