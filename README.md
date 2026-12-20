@@ -35,7 +35,7 @@ The Last Patient takes place in an abandoned psychiatric hospital in Switzerland
 | Font(s) | IM Fell English SC (titles, timer), Special Elite (buttons, body text) |
 | Colours | #171A18 (dark black), #344039 (moss green), #77796D (ash grey), #7A2428 (blood red – panels, blood vials), #D1C8B4 (old paper – text) |
 | Button style | menu buttons: text in Special Elite, hover grows the text and turns it red; settings tabs: worn blood-red 9-sliced plate with an old-paper border and corner nails (`UI_Button_Tab`), the open tab uses a brighter plate (`UI_Button_Tab_Active`); every click punches (DOPunchScale) |
-| Reference resolution | 1920 × 1080 (Canvas Scaler: Scale With Screen Size, Match 0.5) |
+| Reference resolution | 1920 × 1080 (Canvas Scaler: Scale With Screen Size, Match 0.5); backgrounds use an Aspect Ratio Fitter (Envelope Parent) so they never stretch on 4:3 |
 
 ## 6. Project Structure
 ```
@@ -47,7 +47,7 @@ Assets/
   Prefabs/   StyledButton, PatientFilePickup
   Audio/     Music_Ambient_Hospital, SFX_UI_Click, SFX_Game_*
   Plugins/   Demigiant/DOTween (installed plugin, not moved)
-Video/       Name-Surname-Gameplay.mp4
+Video/       Esmanur-Papakci-Gameplay.mp4
 ```
 - Scenes in Build order: 0 Splash · 1 MainMenu · 2 Game
 - Naming: PascalCase, no spaces, no Turkish characters (e.g. `UI_Icon_BloodVial.png`, `PauseMenu.cs`)
@@ -58,7 +58,7 @@ Video/       Name-Surname-Gameplay.mp4
 | `SplashController` | Logo animation, loading bar fill, "done" animation, opens the Main Menu |
 | `MainMenuController` | Play / Settings / Quit, buttons slide in |
 | `SettingsMenu` | Audio, Video and Gameplay tabs; saves every value in PlayerPrefs |
-| `PanelAnimator` | Opens/closes any panel with scale + fade |
+| `PanelAnimator` | Opens/closes any panel: the background fades, the content scales in; shrinks the panel to fit smaller screens (4:3) |
 | `ButtonPunch` | Punch animation + click sound on every button |
 | `TitleBreathing` | Slow breathing loop on the title |
 | `GameController` | Core mechanic: spawns files, score, time, lives, win/lose |
@@ -95,7 +95,7 @@ At least 5 different effects across the project.
 | 3 | Splash logo | Fade + scale in | Scene start | DOFade, DOScale (OutBack) | Done |
 | 4 | Splash bar | Fill, then punch + flash | Scene start / bar full | DOFillAmount, DOPunchScale, DOColor | Done |
 | 5 | Main Menu buttons | Slide in one by one | Scene start | DOAnchorPos + SetDelay | Done |
-| 6 | Settings / Pause panels | Scale in + fade, reverse on close | Open / Close | DOScale, DOFade | Done |
+| 6 | Settings / Pause panels | Background fades in, content scales in (OutBack), reverse on close | Open / Close | DOScale, DOFade | Done |
 | 7 | Settings tabs | Tab content fades in | Tab click | DOFade | Done |
 | 8 | Score text | Pop + bright flash | Score changes | DOPunchScale, DOColor | Done |
 | 9 | Timer | Red tick | Last 10 seconds | DOPunchScale, DOColor | Done |

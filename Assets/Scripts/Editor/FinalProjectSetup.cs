@@ -56,6 +56,9 @@ public static class FinalProjectSetup
         SetupGameScene();
         SetBuildOrder();
         CleanupOldFiles();
+        FitBackground(SplashScene, "Background");
+        FitBackground(MainMenuScene, "BackgroundImage");
+        FitBackground(GameScene, "GameplayBG");
 
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
@@ -67,6 +70,50 @@ public static class FinalProjectSetup
 
         if (!Application.isBatchMode)
             EditorUtility.DisplayDialog("The Last Patient – Setup", "Done! Press Play in the Splash scene.\n\nDetails: Logs/FinalProjectSetup.txt", "OK");
+    }
+
+    /// <summary>
+    /// Responsive backgrounds: keep the image's aspect ratio and cover the whole screen
+    /// (AspectRatioFitter, Envelope Parent) instead of stretching it on 4:3 or other ratios.
+    /// </summary>
+    [MenuItem("Tools/The Last Patient/Fix Background Aspect")]
+    public static void FixBackgroundAspect()
+    {
+        if (!Application.isBatchMode) EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo();
+        string current = SceneManager.GetActiveScene().path;
+
+        FitBackground(SplashScene, "Background");
+        FitBackground(MainMenuScene, "BackgroundImage");
+        FitBackground(GameScene, "GameplayBG");
+
+        if (!string.IsNullOrEmpty(current)) EditorSceneManager.OpenScene(current);
+        Debug.Log("[Setup] Backgrounds now keep their aspect ratio on every screen size.");
+    }
+
+    private static void FitBackground(string scenePath, string objectName)
+    {
+        Scene scene = EditorSceneManager.OpenScene(scenePath, OpenSceneMode.Single);
+        GameObject go = Find(scene, objectName);
+        Image image = go != null ? go.GetComponent<Image>() : null;
+        if (image == null || image.sprite == null)
+        {
+            Debug.LogWarning($"[Setup] Background '{objectName}' not found in {scenePath}");
+            return;
+        }
+
+        var rect = (RectTransform)go.transform;
+        Vector2 parentSize = ((RectTransform)rect.parent).rect.size;
+        rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 0.5f);
+        rect.sizeDelta = parentSize; // never 0 wide, so children keep valid positions
+        rect.pivot = new Vector2(0.5f, 0.5f);
+        rect.anchoredPosition = Vector2.zero;
+
+        var fitter = GetOrAdd<AspectRatioFitter>(go);
+        fitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        fitter.aspectRatio = image.sprite.rect.width / image.sprite.rect.height;
+        image.preserveAspect = false;
+
+        Save(scene);
     }
 
     /// <summary>Used from the command line: Unity -batchmode -executeMethod FinalProjectSetup.RunBatch</summary>
