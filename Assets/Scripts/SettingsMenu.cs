@@ -24,6 +24,10 @@ public class SettingsMenu : MonoBehaviour
     [SerializeField] private GameObject audioPanel;
     [SerializeField] private GameObject videoPanel;
     [SerializeField] private GameObject gameplayPanel;
+    [Tooltip("Background of a closed tab.")]
+    [SerializeField] private Sprite tabSprite;
+    [Tooltip("Background of the open tab.")]
+    [SerializeField] private Sprite activeTabSprite;
 
     [Header("Audio")]
     [SerializeField] private Slider masterVolumeSlider;
@@ -133,12 +137,27 @@ public class SettingsMenu : MonoBehaviour
         foreach (GameObject tab in new[] { audioPanel, videoPanel, gameplayPanel })
             if (tab != null) tab.SetActive(tab == panel);
 
+        // The open tab gets the bright plate, the others the dark one.
+        SetTabLook(audioTabButton, panel == audioPanel);
+        SetTabLook(videoTabButton, panel == videoPanel);
+        SetTabLook(gameplayTabButton, panel == gameplayPanel);
+
         // Small juice: the new tab fades in.
         CanvasGroup group = panel.GetComponent<CanvasGroup>();
         if (group == null) group = panel.AddComponent<CanvasGroup>();
         group.DOKill();
         group.alpha = 0f;
         group.DOFade(1f, 0.2f).SetUpdate(true);
+    }
+
+    private void SetTabLook(Button tabButton, bool active)
+    {
+        if (tabButton == null || tabSprite == null || activeTabSprite == null) return;
+        if (tabButton.targetGraphic is Image image)
+        {
+            image.sprite = active ? activeTabSprite : tabSprite;
+            image.type = Image.Type.Sliced;
+        }
     }
 
     // ---------- Controls ----------

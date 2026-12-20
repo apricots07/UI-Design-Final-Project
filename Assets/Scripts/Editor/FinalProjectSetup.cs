@@ -492,6 +492,8 @@ public static class FinalProjectSetup
         SetRef(settings, "audioPanel", FindChild(panel, "AudioPanel"));
         SetRef(settings, "videoPanel", FindChild(panel, "VideoPanel"));
         SetRef(settings, "gameplayPanel", FindChild(panel, "GamePlayPanel"));
+        SetRef(settings, "tabSprite", Load<Sprite>("Assets/Art/UI/UI_Button_Tab.png"));
+        SetRef(settings, "activeTabSprite", Load<Sprite>("Assets/Art/UI/UI_Button_Tab_Active.png"));
 
         SetRef(settings, "masterVolumeSlider", Comp<Slider>(panel, "MasterVolumeSlider"));
         SetRef(settings, "musicVolumeSlider", Comp<Slider>(panel, "MusicVolumeSlider"));

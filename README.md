@@ -5,7 +5,7 @@
 Name: Esmanur Papakçı · Student No: 240404037 · GitHub: apricots07  
 Unity version: 6000.6.9f1  
 Figma board: https://www.figma.com/design/jTUl4krcm5NLHGVn3a0Ma7/UI-UX-Design?node-id=0-1&t=5KEUiWZswq5p3Leu-1  
-Gameplay video: `Video/Esmanur-Papakci-Gameplay.mp4`  
+Gameplay video: [Video/Esmanur-Papakci-Gameplay.mp4](Video/Esmanur-Papakci-Gameplay.mp4)  
 
 ## 1. Concept
 The Last Patient takes place in an abandoned psychiatric hospital in Switzerland in 1990. The player is Love Quinn, who wakes up from a coma and tries to uncover what happened in the hospital before the mysterious explosion of 1987. In this prototype, patient files appear for a moment in the darkness and slowly fade away; the player clicks them to collect them before they disappear. The goal is to find 15 patient files before the 60-second timer runs out and the lights die.
@@ -34,7 +34,7 @@ The Last Patient takes place in an abandoned psychiatric hospital in Switzerland
 |-----------------------------|----------------------------------------------|
 | Font(s) | IM Fell English SC (titles, timer), Special Elite (buttons, body text) |
 | Colours | #171A18 (dark black), #344039 (moss green), #77796D (ash grey), #7A2428 (blood red – panels, blood vials), #D1C8B4 (old paper – text) |
-| Button style | text buttons in Special Elite with a dark red outline; hover grows the text and darkens the background; every click punches (DOPunchScale) |
+| Button style | menu buttons: text in Special Elite, hover grows the text and turns it red; settings tabs: worn blood-red 9-sliced plate with an old-paper border and corner nails (`UI_Button_Tab`), the open tab uses a brighter plate (`UI_Button_Tab_Active`); every click punches (DOPunchScale) |
 | Reference resolution | 1920 × 1080 (Canvas Scaler: Scale With Screen Size, Match 0.5) |
 
 ## 6. Project Structure
@@ -42,7 +42,7 @@ The Last Patient takes place in an abandoned psychiatric hospital in Switzerland
 Assets/
   Scenes/    Splash, MainMenu, Game
   Scripts/   one script per class (+ Editor/ tools)
-  Art/UI/    UI_Background_*, UI_Icon_*, UI_Bar_*, UI_Panel_*, UI_Overlay_*
+  Art/UI/    UI_Background_*, UI_Button_*, UI_Icon_*, UI_Bar_*, UI_Panel_*, UI_Overlay_*
   Fonts/     SpecialElite, IMFellEnglishSC (TTF + TMP font assets + licences)
   Prefabs/   StyledButton, PatientFilePickup
   Audio/     Music_Ambient_Hospital, SFX_UI_Click, SFX_Game_*
@@ -132,5 +132,5 @@ At least 5 different effects across the project.
 | IM Fell English SC font | Igino Marini, Google Fonts | SIL Open Font License 1.1 (`Assets/Fonts/IMFellEnglishSC/OFL.txt`) |
 | Vignette overlay (`UI_Overlay_Vignette.png`) | [source site] | [licence] |
 | Backgrounds (`UI_Background_*`) | Generated with an AI image tool | Own work for this project |
-| Icons `UI_Icon_BloodVial`, `UI_Icon_BloodVial_Empty`, `UI_Icon_PatientFile`, `UI_Icon_Pause`, `UI_Panel_Rounded` | Generated with code (Claude) | Own work for this project |
+| Icons `UI_Button_Tab`, `UI_Button_Tab_Active`, `UI_Icon_BloodVial`, `UI_Icon_BloodVial_Empty`, `UI_Icon_PatientFile`, `UI_Icon_Pause`, `UI_Panel_Rounded` | Generated with code (Claude) | Own work for this project |
 | Music and sound effects (`Assets/Audio`) | Generated with code (Claude) | Own work for this project |

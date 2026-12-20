@@ -4701,6 +4701,8 @@ MonoBehaviour:
   audioPanel: {fileID: 1960678867}
   videoPanel: {fileID: 802202902}
   gameplayPanel: {fileID: 1850663589}
+  tabSprite: {fileID: 21300000, guid: bcaf89afd1184e6ba7f308465f07ba98, type: 3}
+  activeTabSprite: {fileID: 21300000, guid: f05f72f6d6164d27ab3ab82865cd66d3, type: 3}
   masterVolumeSlider: {fileID: 1698813366}
   musicVolumeSlider: {fileID: 1659031880}
   sfxVolumeSlider: {fileID: 667025958}
@@ -9013,10 +9015,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.19607843, g: 0.023529412, b: 0.023529412, a: 1}
-    m_HighlightedColor: {r: 0.20784314, g: 0.023529412, b: 0.023529412, a: 1}
-    m_PressedColor: {r: 0.09411765, g: 0.007843138, b: 0.007843138, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_PressedColor: {r: 0.75, g: 0.65, b: 0.62, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -9049,15 +9051,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.5568628, g: 0.078431375, b: 0.078431375, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1748609063333853749, guid: c2760bf2dc921974a87f1fac2ad23ca5, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: bcaf89afd1184e6ba7f308465f07ba98, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -9065,7 +9067,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 2.5
 --- !u!222 &1471157531
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -9087,7 +9089,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverDarken
   backgroundImage: {fileID: 0}
-  darkenAmount: 0.55
+  darkenAmount: 0.8
   transitionSpeed: 8
 --- !u!114 &1471157533
 MonoBehaviour:
@@ -10214,10 +10216,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.19607843, g: 0.023529412, b: 0.023529412, a: 1}
-    m_HighlightedColor: {r: 0.20784314, g: 0.023529412, b: 0.023529412, a: 1}
-    m_PressedColor: {r: 0.09411765, g: 0.007843138, b: 0.007843138, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_PressedColor: {r: 0.75, g: 0.65, b: 0.62, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -10250,15 +10252,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.5568628, g: 0.078431375, b: 0.078431375, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1748609063333853749, guid: c2760bf2dc921974a87f1fac2ad23ca5, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: bcaf89afd1184e6ba7f308465f07ba98, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -10266,7 +10268,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 2.5
 --- !u!222 &1703510932
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10288,7 +10290,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverDarken
   backgroundImage: {fileID: 0}
-  darkenAmount: 0.55
+  darkenAmount: 0.8
   transitionSpeed: 8
 --- !u!114 &1703510934
 MonoBehaviour:
@@ -10764,10 +10766,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.19607843, g: 0.023529412, b: 0.023529412, a: 1}
-    m_HighlightedColor: {r: 0.20784314, g: 0.023529412, b: 0.023529412, a: 1}
-    m_PressedColor: {r: 0.09411765, g: 0.007843138, b: 0.007843138, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_PressedColor: {r: 0.75, g: 0.65, b: 0.62, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -10800,15 +10802,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.55345905, g: 0.0783196, b: 0.0783196, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1748609063333853749, guid: c2760bf2dc921974a87f1fac2ad23ca5, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: bcaf89afd1184e6ba7f308465f07ba98, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -10816,7 +10818,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 2.5
 --- !u!222 &1753452397
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10838,7 +10840,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverDarken
   backgroundImage: {fileID: 0}
-  darkenAmount: 0.55
+  darkenAmount: 0.8
   transitionSpeed: 8
 --- !u!114 &1753452399
 MonoBehaviour:
