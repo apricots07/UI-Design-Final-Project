@@ -26,7 +26,7 @@ The Last Patient takes place in an abandoned psychiatric hospital in Switzerland
 
 ## 4. UI Vision
 - **Feel:** dark, tense and old-fashioned, like a forgotten hospital archive. Movements are short and sharp, so the UI feels nervous, not cute.
-- **Inspiration:** [game 1 – what you took], [game 2 – what you took], [game 3 – what you took]. *(fill in from your Figma moodboard)*
+- **Inspiration:** *Outlast* (Red Barrels) – abandoned asylum setting, dark green tones and a minimal HUD; *Amnesia: The Dark Descent* (Frictional Games) – old-paper notes and serif/handwritten typography; *Resident Evil 2 Remake* (Capcom) – collectible case files shown in a typewriter font, which inspired the patient files and the Special Elite font.
 - **How the UI helps the player:** score, time and lives are always in the corners of the screen. The timer turns red and ticks in the last 10 seconds, a lost life cracks and drains a blood vial and flashes the screen red, and every collected file shows a "+1 PATIENT FILE" message, so the player understands what happened without reading anything.
 
 ## 5. Style Guide
@@ -120,7 +120,7 @@ At least 5 different effects across the project.
 - Commit: "Add playtest results"
 
 ## AI Use
-- **AI image tools**: used to create background images and graphic elements for the hospital atmosphere (Splash, Main Menu and Game backgrounds).
+- **ChatGPT (OpenAI)**: all the game's images (Splash, Main Menu and Game backgrounds, vignette overlay and other graphic elements) were generated with ChatGPT in the style of the game. Reference games: Outlast, Amnesia: The Dark Descent, Resident Evil 2 Remake.
 - **Claude (Anthropic)** – I used AI support for these parts:
   - **Button backgrounds:** the worn blood-red plates of the Settings tab buttons (`UI_Button_Tab`, `UI_Button_Tab_Active`) were made with AI.
   - **Patient file animation:** I could not set up the animation of the patient files on the Game Play screen myself (pop in, slowly fade, fly up when collected), so it was made with AI (`PatientFilePickup.cs`).
@@ -136,7 +136,7 @@ At least 5 different effects across the project.
 | DOTween (HOTween v2) | Demigiant – dotween.demigiant.com | Free DOTween licence |
 | Special Elite font | Astigmatic, Google Fonts | Apache License 2.0 (`Assets/Fonts/SpecialElite/LICENSE.txt`) |
 | IM Fell English SC font | Igino Marini, Google Fonts | SIL Open Font License 1.1 (`Assets/Fonts/IMFellEnglishSC/OFL.txt`) |
-| Vignette overlay (`UI_Overlay_Vignette.png`) | [source site] | [licence] |
-| Backgrounds (`UI_Background_*`) | Generated with an AI image tool | Own work for this project |
+| Vignette overlay (`UI_Overlay_Vignette.png`) | Generated with ChatGPT | Own work for this project |
+| Backgrounds (`UI_Background_*`) | Generated with ChatGPT | Own work for this project |
 | Icons `UI_Button_Tab`, `UI_Button_Tab_Active`, `UI_Icon_BloodVial`, `UI_Icon_BloodVial_Empty`, `UI_Icon_PatientFile`, `UI_Icon_Pause`, `UI_Panel_Rounded` | Generated with code (Claude) | Own work for this project |
 | Music and sound effects (`Assets/Audio`) | Generated with code (Claude) | Own work for this project |
